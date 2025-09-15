@@ -59,10 +59,9 @@ while(True):
             update_canvas()
             x = x + 2
             delay(0.01)
-        #다시 돌아올 시 원으로 움직이기 실행!!!
-        if (x == 400 and y == 90):
-            rectangle = False
-            circle = True
+
+        rectangle = False
+        circle = True
 
     elif(circle):
         #for 문으로 각도를 2도씩 증가시키며 원으로 움직이게 하기!!!
@@ -76,8 +75,8 @@ while(True):
             character.draw_now(x, y)
             delay(0.01)
 
-        rectangle = True
         circle = False
+        rectangle = True
 
 #그림 창 닫기
 close_canvas()
